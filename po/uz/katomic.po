@@ -155,7 +155,7 @@ msgstr "Dmitry Suzdalev"
 #: main.cpp:56
 #, kde-format
 msgid "Porting to KDE4. Current maintainer"
-msgstr "KDE4 ga port qiliş. Joriy qöllab-quvvatlovçi"
+msgstr "KDE4ga port qiliş. Joriy qöllab-quvvatlovçi"
 
 #: main.cpp:57
 #, kde-format
@@ -215,7 +215,7 @@ msgstr "Brian Croom"
 #: main.cpp:64
 #, kde-format
 msgid "Port to use KGameRenderer"
-msgstr "KGameRendererʼga ötkaziş"
+msgstr "KGameRendererga ötkaziş"
 
 #: main.cpp:73
 #, kde-format
